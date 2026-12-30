@@ -6,10 +6,29 @@
 
 <h1 align="center">⚙️ FLYWHEEL</h1>
 
+When your team keeps choosing between the same approaches, record how well each worked. Flywheel uses those results to recommend what to try next for that type of job.
+
+## Which approach has worked best so far?
+
+The demo gives one option scores of 0.90, 0.80 and 0.85. The other two tried options score 0.50 and 0.30. On a fresh run, the first option leads with a **0.85 average** and three recorded attempts.
+
+- **Choose a prompt** — Track how many required fields each extraction prompt gets right. Use the ranked history to choose a starting point for the next similar document.
+- **Evaluate a workflow** — Compare two ways to prepare a report using the same review checklist. Check how many trials each has before favoring one.
+
+> [!TIP]
+> In a fresh copy, run `node examples/demo.cjs`. Read the sample count `n` and `avgReward` beside the recommendation.
+
+The example uses invented scores to illustrate ranking. Keep scores comparable within each kind of task and collect fresh results when conditions change.
+
+<details>
+<summary><strong>Technical overview</strong></summary>
+
 <p align="center">
   <b>A tiny, dependency-free RL brain that learns which approach wins for each task type — and recommends the best next move.</b><br>
   <sub>Turn every outcome into a policy update. FLYWHEEL generalizes proven bandit math (win-rate·0.6 + avg-reward·0.4 + exploration + count-decay) from 'which model wins' to 'which action wins for THIS task type', so each thing your agent does biases the next decision. Recall the best past approach; reward outcomes; exploit and explore. Zero dependencies, atomic writes, never throws.</sub>
 </p>
+
+</details>
 
 <p align="center">
 <img src="https://img.shields.io/badge/license-MIT-F5A623" alt="MIT">
