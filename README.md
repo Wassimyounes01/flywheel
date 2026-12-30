@@ -20,6 +20,18 @@ The demo gives one option scores of 0.90, 0.80 and 0.85. The other two tried opt
 
 The example uses invented scores to illustrate ranking. Keep scores comparable within each kind of task and collect fresh results when conditions change.
 
+## Keep a tentative grade from steering future choices
+
+A team collecting feedback in chat might give an uncertain first impression the same weight as a carefully reviewed result when choosing a default template.
+
+**Worked example** — Record a confirmed outcome for a short troubleshooting guide, then save the current ranking for that task type. A second reviewer likes the same template but has seen only the opening page. Record a reward of 1 with confidence 0.4. That falls below the 0.55 threshold. Look for `low_conf` in the history and `policy_updated` set to false.
+
+**What you gain** — The note remains available for follow-up while the action’s recorded sample count stays unchanged. Check it again after a complete review with a reliable score.
+
+**When to keep it simple** — A simple vote works for a one-time choice. Recommendations depend on comparable scores and honest confidence estimates.
+
+[Compare related tools](../../../genesis-suite/blob/codex/initial-release/TOOLS.md) · [Test against your current workflow](../../../genesis-suite/blob/codex/initial-release/WORKFLOWS.md)
+
 <details>
 <summary><strong>Technical overview</strong></summary>
 
